@@ -1,11 +1,41 @@
-ㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/0b64f276-8c5e-45e1-8e3c-57ee327aa156" />
-ㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤJake Englishㅤ ㅤ<img width="20" height="12" alt="image" src="https://github.com/user-attachments/assets/a4aa200a-8d91-49b8-8ad3-289623abd3fc" />ㅤ ㅤHe / any
+<div align="center">
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/982fb78a-c030-45b9-bd4d-f9d789d9ca9d" />ㅤㅤ<img width="99" height="57" alt="image" src="https://github.com/user-attachments/assets/68f452ff-0899-4568-9244-72fe057b5b15" />ㅤㅤ<img width="99" height="56" alt="image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d2347eb5-8260-416c-89c2-b4ffaf2b9293/di0fj9v-0dc17125-595b-49d6-9c05-7518fe7b04c1.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9kMjM0N2ViNS04MjYwLTQxNmMtODljMi1iNGZmYWYyYjkyOTMvZGkwZmo5di0wZGMxNzEyNS01OTViLTQ5ZDYtOWMwNS03NTE4ZmU3YjA0YzEuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.7ThFbxkF0Xda_S_bvdQzfEsfh1kK7RgVb0yTpiOp24Q" />ㅤㅤ<img width="99" height="56" alt="image" src="https://i.postimg.cc/26BQx7DV/di0fj9v-0dc17125-595b-49d6-9c05-7518fe7b04c1.png" />
+<img src="https://i.postimg.cc/9F62krB2/tumblr-301c38d42e07517bc85ba31930871c75-20dde199-540-(1).gif" width="500" alt="my paws">
+<br><br>
+<img src="https://i.postimg.cc/SRYbKhGD/tumblr-2fd58d5ee2ff459b8a5c7e1fdc58dd4f-edc38068-75.gif" width="120" alt="me texting da frends">
+
+<img src="divider.svg" width="300" alt="">
+
+<br><br>
+
+<p>  ㅤ<b>ʝɑƙ౿ ᵒᵘ ʝ𝗈𝗁𐓣</b> ㅤㅤ⏖ㅤㅤ <b>He /  Any</b> ㅤㅤ</p>
+
+<br><br>
+
+<div align="center">
+<p>AuDHD &nbsp;BPD &nbsp;<b>SYS</b> &emsp;&emsp;&emsp; DemiBoy &nbsp;<b>Gay &nbsp;Bear</b></p>
+<p> masc terms &emsp; &nbsp;<b>non-human terms</b></p>
+<p>True &nbsp;<b>Jerbert</b> &nbsp; <b>Jenglish</b></p>
+<p><b>9w8</b> &emsp; sx / so 927 &emsp; <b>esfj</b> &emsp; s/L/U|A|i</p>
+<p>prospit &emsp;&emsp; <b>page of</b> hope</p>
+</div>
+
+<br><br>
+
+<img src="https://i.postimg.cc/Y0yr0Rg2/tumblr-54ea8b3943f698fd1f4dceffff387d06-898427a9-100.gif" width="120" alt="stamp 1">
+<img src="https://i.postimg.cc/jjQRPtPK/jognn.png" width="120" alt="stamp 2">
+<img src="https://i.postimg.cc/C56h57DY/tumblr-7e8870da8647355f8d94560d677e668f-a61fd201-100.gif" width="120" alt="stamp 3">
+<img src="https://i.postimg.cc/x8Ff85Hn/jaekke.png" width="120" alt="stamp 4">
+
+<br><br>
+
+<table><tr><td align="center" width="500">b͜ყı : I almost never play pt and if I play its with friends. I might never talk to you ok sorry!!<br>ᑯnı : Basic DNI criteria (Racist, Transphobic, Homophobic, Ableist, ETC.) .  Pro / Com / Dark Shippers .  +24ㅤ -15  .  Radqueers</td></tr></table>
+
+<br><br>
+
+<p>do not  <a href="https://youtu.be/bQHxLSgQRqc?si=WFb65sXPt2cdJo6o">copy me</a>  please!</p>
 
 
+<img src="https://i.postimg.cc/9F62krB2/tumblr-301c38d42e07517bc85ba31930871c75-20dde199-540-(1).gif" width="500" alt="my paws">
+
+</div>
