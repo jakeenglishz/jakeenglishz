@@ -4,7 +4,6 @@
 <br><br>
 <img src="https://i.postimg.cc/SRYbKhGD/tumblr-2fd58d5ee2ff459b8a5c7e1fdc58dd4f-edc38068-75.gif" width="120" alt="me texting da frends">
 
-<img src="divider.svg" width="300" alt="">
 
 <br><br>
 
