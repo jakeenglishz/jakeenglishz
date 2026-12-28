@@ -29,8 +29,9 @@
 
 <br><br>
 
-<table><tr><td align="center" width="500">b͜ყı : I almost never play pt and if I play its with friends. I might never talk to you ok sorry!!<br>ᑯnı : Basic DNI criteria (Racist, Transphobic, Homophobic, Ableist, ETC.) .  Pro / Com / Dark Shippers .  +24ㅤ -15  .  Radqueers</td></tr></table>
+<table><tr><td align="center" width="500">b͜ყı : I almost never play pt and if I play its with quemados gc. I might never talk to you ok sorry!!<br>ᑯnı : Basic DNI criteria (Racist, Transphobic, Homophobic, Ableist, ETC.) .  Pro / Com / Dark Shippers .  +24ㅤ -15  .  Radqueers</td></tr></table>
 
+<p>  ㅤshotout to Dave , Kanni and Ciel !! ㅤㅤ</p>
 <br><br>
 
 <p>do not  <a href="https://youtu.be/bQHxLSgQRqc?si=WFb65sXPt2cdJo6o">copy me</a>  please!</p>
